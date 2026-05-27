@@ -1,0 +1,91 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;700;900&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  .fb-wrap{display:flex;min-height:520px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;background:#fff;border-radius:var(--border-radius-lg);overflow:hidden;border:0.5px solid var(--color-border-tertiary);}
+  .fb-left{flex:1;padding:32px 40px;display:flex;flex-direction:column;background:#fff;}
+  .fb-logo{width:44px;height:44px;background:#1877F2;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:24px;}
+  .fb-logo svg{width:26px;height:26px;fill:#fff;}
+  .fb-mockup{flex:1;display:flex;align-items:center;justify-content:center;position:relative;}
+  .phone-big{width:148px;height:240px;background:#f0f0f0;border-radius:16px;border:3px solid #ccc;overflow:hidden;position:relative;box-shadow:0 8px 24px rgba(0,0,0,0.12);}
+  .phone-big .p-img{width:100%;height:65%;background:linear-gradient(160deg,#e9967a,#c47b38);display:flex;align-items:center;justify-content:center;font-size:40px;}
+  .phone-big .p-bar{position:absolute;top:8px;right:8px;background:rgba(80,60,180,0.85);color:#fff;font-size:9px;padding:2px 6px;border-radius:8px;font-weight:700;}
+  .phone-small{width:110px;height:160px;background:#fff;border-radius:14px;border:2px solid #ddd;overflow:hidden;position:absolute;left:-16px;top:60px;box-shadow:0 6px 18px rgba(0,0,0,0.12);}
+  .phone-small .ps-top{width:100%;height:50%;background:linear-gradient(135deg,#4a7c4e,#2d5a30);display:flex;align-items:center;justify-content:center;font-size:28px;}
+  .phone-small .ps-bar{display:flex;gap:4px;padding:6px 8px;}
+  .phone-small .ps-line{height:5px;background:#eee;border-radius:3px;flex:1;}
+  .emoji-laugh{position:absolute;left:-8px;top:28px;font-size:26px;filter:drop-shadow(0 2px 4px rgba(0,0,0,0.15));}
+  .emoji-heart{position:absolute;right:-12px;bottom:48px;font-size:24px;filter:drop-shadow(0 2px 4px rgba(0,0,0,0.15));}
+  .avatar-circle{position:absolute;bottom:-10px;right:-24px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#f5a623,#e8762e);border:3px solid #fff;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,0.15);}
+  .tagline{margin-top:auto;padding-top:28px;}
+  .tagline h1{font-size:42px;font-weight:900;color:#1c1e21;line-height:1.05;}
+  .tagline h1 span{color:#1877F2;}
+  .fb-right{width:360px;min-width:320px;border-left:0.5px solid var(--color-border-tertiary);display:flex;flex-direction:column;justify-content:center;padding:36px 32px;}
+  .fb-right-header{display:flex;align-items:center;gap:10px;margin-bottom:28px;}
+  .fb-back{width:28px;height:28px;background:var(--color-background-secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;border:0.5px solid var(--color-border-tertiary);}
+  .fb-right-header h2{font-size:17px;font-weight:700;color:var(--color-text-primary);}
+  .fb-input{width:100%;padding:12px 14px;border:1px solid #ccd0d5;border-radius:6px;font-size:15px;color:var(--color-text-primary);background:var(--color-background-primary);outline:none;margin-bottom:14px;transition:border 0.15s;}
+  .fb-input:focus{border-color:#1877F2;box-shadow:0 0 0 2px rgba(24,119,242,0.15);}
+  .fb-input::placeholder{color:#90949c;}
+  .fb-btn-primary{width:100%;padding:13px;background:#1877F2;color:#fff;border:none;border-radius:6px;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:14px;transition:background 0.15s;}
+  .fb-btn-primary:hover{background:#166fe5;}
+  .fb-forgot{text-align:center;color:#1877F2;font-size:14px;cursor:pointer;margin-bottom:20px;}
+  .fb-forgot:hover{text-decoration:underline;}
+  .fb-divider{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:0 0 18px;}
+  .fb-btn-new{width:100%;padding:12px;background:#fff;color:#42b72a;border:1px solid #42b72a;border-radius:6px;font-size:15px;font-weight:700;cursor:pointer;transition:background 0.15s;}
+  .fb-btn-new:hover{background:#f0fff0;}
+  .fb-meta{text-align:center;margin-top:20px;color:var(--color-text-secondary);font-size:12px;display:flex;align-items:center;justify-content:center;gap:4px;}
+  .meta-logo{font-size:18px;font-weight:900;color:var(--color-text-secondary);letter-spacing:-0.5px;}
+</style>
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Trang đăng nhập kiểu Facebook</h2>
+<div class="fb-wrap">
+  <div class="fb-left">
+    <div class="fb-logo">
+      <svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+    </div>
+    <div class="fb-mockup">
+      <div style="position:relative;width:180px;height:260px;">
+        <div class="phone-small">
+          <div class="ps-top">🌿</div>
+          <div class="ps-bar"><div class="ps-line"></div><div class="ps-line" style="flex:0.6"></div></div>
+          <div class="ps-bar"><div class="ps-line" style="flex:0.8"></div><div class="ps-line"></div></div>
+        </div>
+        <div class="emoji-laugh">😄</div>
+        <div style="position:absolute;right:-32px;top:0;">
+          <div class="phone-big">
+            <div class="p-img">👩🏾</div>
+            <div class="p-bar">⏰ 16:45</div>
+            <div style="padding:8px;display:flex;gap:4px;margin-top:4px;">
+              <div style="height:4px;background:#1877F2;border-radius:2px;flex:1;"></div>
+              <div style="height:4px;background:#ddd;border-radius:2px;width:20px;"></div>
+              <div style="height:4px;background:#ddd;border-radius:2px;width:20px;"></div>
+            </div>
+          </div>
+        </div>
+        <div class="emoji-heart">❤️</div>
+        <div class="avatar-circle">😊</div>
+      </div>
+    </div>
+    <div class="tagline">
+      <h1>Explore the things <span>you love.</span></h1>
+    </div>
+  </div>
+  <div class="fb-right">
+    <div class="fb-right-header">
+      <div class="fb-back">
+        <i class="ti ti-arrow-left" style="font-size:14px;color:var(--color-text-secondary);" aria-hidden="true"></i>
+      </div>
+      <h2>Log in to Facebook</h2>
+    </div>
+    <input class="fb-input" type="text" placeholder="Email address or mobile number" />
+    <input class="fb-input" type="password" placeholder="Password" />
+    <button class="fb-btn-primary">Log in</button>
+    <div class="fb-forgot">Forgotten password?</div>
+    <hr class="fb-divider"/>
+    <button class="fb-btn-new">Create new account</button>
+    <div class="fb-meta">
+      <span style="font-size:16px;font-weight:900;letter-spacing:-0.5px;">∞</span>
+      <span class="meta-logo">Meta</span>
+    </div>
+  </div>
+</div>
